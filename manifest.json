@@ -1,0 +1,42 @@
+{
+  "name": "탐정추적파일 - 탐정·불륜 추적·증거 가이드 영상 한 편씩",
+  "short_name": "탐정추적파일",
+  "description": "탐정 현장 썰·불륜·외도 추적·변호사 증거 가이드·사기·잠적 추적·흥신소 실화 토크·수사 기법·주의사항·레전드 추적 사연까지, 추적의 모든 영상을 한 화면에 하나씩. 원본 영상은 유튜브에서 그대로 재생됩니다.",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060b18",
+  "theme_color": "#060b18",
+  "categories": [
+    "entertainment",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
